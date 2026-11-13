@@ -27,3 +27,7 @@ sentinel = "backend_security_sentinel.cli:main"
 where = ["."]
 include = ["sentinel*", "backend_security_sentinel*"]
 
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
